@@ -19,3 +19,21 @@
 </body></html>
 
 
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Terms of Service - {{APP_NAME}}</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;color:#222}h1,h2{line-height:1.2}</style></head>
+<body>
+<h1>Terms of Service</h1>
+<p>Last updated: 30 November 2026</p>
+<p>{{APP_NAME}} ("the app") is a private tool operated by Luke van Hulzen ("I", "me") for creating and publishing short videos to TikTok accounts that I own. It is not a public service.</p>
+<h2>Use of the app</h2>
+<p>The app is used only by me, on accounts I own and am authorised to post to. Videos it publishes are my own content, and any promotion of products is clearly disclosed as advertising and as AI-assisted. I am responsible for complying with TikTok's Terms of Service, Community Guidelines, commercial content policies and applicable advertising rules.</p>
+<h2>No warranty</h2>
+<p>The app is provided as is, without warranties of any kind. I do not guarantee any particular results, views or earnings.</p>
+<h2>Liability</h2>
+<p>To the extent permitted by law, I am not liable for any loss arising from use of the app.</p>
+<h2>Changes and contact</h2>
+<p>I may update these terms by changing this page. Questions: {{EMAIL}}.</p>
+<p>These terms are governed by the laws of England and Wales.</p>
+</body></html>
